@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>digitalhost — Domínios, Sites Económicos & E-mail Profissional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans + Inter + JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAF9;
+            color: #18181B;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-emerald-700 selection:text-white">
+
+    <!-- ================= BARRA SUPERIOR / NAVEGAÇÃO ================= -->
+    <header class="sticky top-0 z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logotipo Tipográfico Limpo -->
+                <a href="#home" class="group flex flex-col">
+                    <div class="font-display text-2xl tracking-tight text-zinc-900 flex items-center">
+                        <span class="font-normal">digital</span><span class="font-extrabold">host</span><span class="inline-block w-2 h-2 rounded-full bg-emerald-600 ml-1 group-hover:scale-125 transition-transform"></span>
+                    </div>
+                    <span class="text-[11px] text-zinc-500 font-medium tracking-wide">
+                        Domínios, Hospedagem & E-mail Profissional
+                    </span>
+                </a>
+
+                <!-- Links de Navegação -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="#proposta" class="px-3.5 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-950 rounded-lg hover:bg-stone-200/50 transition-colors">Como Funciona</a>
+                    <a href="#hosting" class="px-3.5 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-950 rounded-lg hover:bg-stone-200/50 transition-colors">Hospedagem</a>
+                    <a href="#domains" class="px-3.5 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-950 rounded-lg hover:bg-stone-200/50 transition-colors">Domínios & E-mail</a>
+                    <a href="#hardware" class="px-3.5 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-950 rounded-lg hover:bg-stone-200/50 transition-colors">Suporte IT</a>
+                    <a href="#team" class="px-3.5 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-950 rounded-lg hover:bg-stone-200/50 transition-colors">Equipa</a>
+                </nav>
+
+                <!-- Botão Principal -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-zinc-900 hover:bg-emerald-700 text-white font-semibold text-sm transition-colors shadow-sm flex items-center gap-2">
+                        <span>Começar Agora</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Menu Mobile -->
+                <div class="md:hidden">
+                    <button onclick="toggleMenu()" class="text-zinc-700 hover:text-zinc-950 p-2">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Mobile -->
+        <div id="mobile-drawer" class="hidden md:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#proposta" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-medium text-zinc-700 hover:bg-stone-100 rounded-lg">Como Funciona</a>
+            <a href="#hosting" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-medium text-zinc-700 hover:bg-stone-100 rounded-lg">Hospedagem</a>
+            <a href="#domains" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-medium text-zinc-700 hover:bg-stone-100 rounded-lg">Domínios & E-mail</a>
+            <a href="#hardware" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-medium text-zinc-700 hover:bg-stone-100 rounded-lg">Suporte IT</a>
+            <a href="#team" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-medium text-zinc-700 hover:bg-stone-100 rounded-lg">Equipa</a>
+            <a href="#contact" onclick="toggleMenu()" class="block py-2.5 px-3 text-sm font-semibold text-emerald-700 bg-emerald-50 rounded-lg">Pedir Orçamento</a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow">
+
+        <!-- ================= SEÇÃO 1: HERO / PROPOSTA IMEDIATA ================= -->
+        <section id="home" class="pt-10 pb-20 lg:pt-14 lg:pb-24 border-b border-stone-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Coluna Esquerda: Mensagem Clara ao Empreendedor -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold shadow-sm">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                            Ideal para quem está a abrir negócio e quer economizar
+                        </div>
+
+                        <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-zinc-900 tracking-tight leading-[1.08]">
+                            O seu site económico, domínio registado e <span class="text-emerald-700">e-mail com o nome da sua empresa.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-zinc-600 max-w-2xl leading-relaxed">
+                            Não precisa gastar fortunas para ter uma presença digital séria. Nós <strong>registamos o seu domínio</strong>, <strong>criamos e hospedamos a sua página a preços bem económicos</strong> e configuramos os seus e-mails profissionais para que o seu negócio passe confiança desde o primeiro contacto.
+                        </p>
+
+                        <!-- Barra de Pesquisa de Domínio Limpa -->
+                        <div class="pt-1 max-w-2xl">
+                            <form onsubmit="searchDomain(event)" class="bg-white p-2 rounded-2xl border border-stone-300 shadow-xl shadow-stone-200/70 flex flex-col sm:flex-row gap-2 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-600/10 transition-all">
+                                <div class="relative flex-grow flex items-center">
+                                    <i class="fa-solid fa-magnifying-glass text-zinc-400 pl-4 pr-3"></i>
+                                    <input type="text" id="domain-search-input" placeholder="Escreva o nome da sua empresa (ex: suaempresa.pt)..." required class="w-full bg-transparent text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none py-3">
+                                </div>
+                                <button type="submit" class="px-6 py-3 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm rounded-xl transition-colors whitespace-nowrap">
+                                    Verificar Domínio
+                                </button>
+                            </form>
+                            <div id="domain-search-output" class="mt-3 text-sm font-medium hidden"></div>
+                            <div class="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-zinc-500 pl-2">
+                                <span><strong class="text-zinc-800">.pt</strong> €8.90/ano</span>
+                                <span><strong class="text-zinc-800">.com</strong> €11.50/ano</span>
+                                <span><strong class="text-zinc-800">.eu</strong> €6.90/ano</span>
+                                <span><strong class="text-zinc-800">.net</strong> €12.90/ano</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Cartão Visual "Chave na Mão" -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 transition-all duration-300 p-6 sm:p-8 space-y-6">
+                            <div class="flex items-center justify-between border-b border-stone-100 pb-4">
+                                <div>
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Solução Chave na Mão</span>
+                                    <h2 class="text-lg font-bold text-zinc-900 mt-0.5">Tudo o que fazemos por si</h2>
+                                </div>
+                                <span class="text-xs font-semibold bg-stone-100 text-zinc-700 px-3 py-1 rounded-full">Sem burocracia</span>
+                            </div>
+
+                            <!-- Comparação intuitiva de credibilidade -->
+                            <div class="space-y-2.5">
+                                <div class="p-3 rounded-xl bg-stone-50 border border-stone-200/70 flex items-center justify-between opacity-75">
+                                    <div class="flex items-center gap-2.5">
+                                        <i class="fa-solid fa-xmark text-rose-500 text-sm"></i>
+                                        <span class="font-mono text-xs text-zinc-500 line-through">empresa.vendas2026@gmail.com</span>
+                                    </div>
+                                    <span class="text-[11px] text-zinc-400">Amador</span>
+                                </div>
+
+                                <div class="p-3.5 rounded-xl bg-emerald-50/80 border border-emerald-200 flex items-center justify-between">
+                                    <div class="flex items-center gap-2.5">
+                                        <i class="fa-solid fa-check text-emerald-700 text-sm"></i>
+                                        <span class="font-mono text-xs sm:text-sm font-semibold text-emerald-950">contacto@suaempresa.pt</span>
+                                    </div>
+                                    <span class="text-[11px] font-semibold text-emerald-800 bg-emerald-200/60 px-2 py-0.5 rounded">Profissional</span>
+                                </div>
+                            </div>
+
+                            <!-- Lista limpa dos 3 pilares -->
+                            <ul class="space-y-3.5 text-sm text-zinc-700 pt-1">
+                                <li class="flex items-start gap-3">
+                                    <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</div>
+                                    <div>
+                                        <strong class="text-zinc-900">Registo do seu domínio</strong> — garantimos o nome oficial do seu negócio na internet.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</div>
+                                    <div>
+                                        <strong class="text-zinc-900">Criação e hospedagem económica</strong> — fazemos a sua página moderna a preço acessível para poupar no início.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</div>
+                                    <div>
+                                        <strong class="text-zinc-900">Servidor de e-mails corporativos</strong> — comunique com clientes usando o domínio da empresa.
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <a href="#contact" class="w-full py-3.5 px-5 rounded-xl bg-zinc-900 hover:bg-emerald-700 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 shadow-sm">
+                                <span>Quero Aproveitar Esta Condição Económica</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO DE PROPOSTA DE VALOR (4 PASSOS CLAROS) ================= -->
+        <section id="proposta" class="py-20 bg-white border-b border-stone-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-14">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Como Ajudamos o Seu Negócio</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Uma estrutura completa sem dor de cabeça técnica</h2>
+                    <p class="text-zinc-600 mt-3 text-base">Você foca nos seus clientes e nas suas vendas; nós tratamos de toda a parte técnica para colocar a sua empresa no ar.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-6 rounded-2xl bg-[#FAFAF9] border border-stone-200/80 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 hover:border-emerald-600/50 transition-all duration-300">
+                        <span class="font-mono text-xs font-semibold text-emerald-700">01 / DOMÍNIO</span>
+                        <h3 class="text-lg font-bold text-zinc-900 mt-2">Registo do Nome</h3>
+                        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">Pesquisamos, registamos e configuramos o seu domínio <code class="text-zinc-800 font-mono text-xs">.pt</code> ou <code class="text-zinc-800 font-mono text-xs">.com</code> em seu nome.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-[#FAFAF9] border border-stone-200/80 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 hover:border-emerald-600/50 transition-all duration-300">
+                        <span class="font-mono text-xs font-semibold text-emerald-700">02 / PÁGINA WEB</span>
+                        <h3 class="text-lg font-bold text-zinc-900 mt-2">Criação Económica</h3>
+                        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">Desenvolvemos uma página rápida, elegante e adaptada a telemóvel a preços pensados para quem está a começar.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-[#FAFAF9] border border-stone-200/80 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 hover:border-emerald-600/50 transition-all duration-300">
+                        <span class="font-mono text-xs font-semibold text-emerald-700">03 / HOSPEDAGEM</span>
+                        <h3 class="text-lg font-bold text-zinc-900 mt-2">Alojamento Seguro</h3>
+                        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">Mantemos o seu site online 24 horas por dia com certificado de segurança SSL incluído.</p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-[#FAFAF9] border border-stone-200/80 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 hover:border-emerald-600/50 transition-all duration-300">
+                        <span class="font-mono text-xs font-semibold text-emerald-700">04 / E-MAIL PRÓPRIO</span>
+                        <h3 class="text-lg font-bold text-zinc-900 mt-2">Credibilidade Total</h3>
+                        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">Configuramos o seu servidor de e-mail para enviar propostas com o domínio da sua empresa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 2: PLANOS DE HOSPEDAGEM ================= -->
+        <section id="hosting" class="py-24 border-b border-stone-200/80 bg-[#FAFAF9]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Planos Transparentes</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Hospedagem Web & E-mail</h2>
+                    <p class="text-zinc-600 mt-3">Escolha o plano adequado ao tamanho atual do seu negócio, sem surpresas na fatura.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+                    <!-- Plan 1: Básico -->
+                    <div class="bg-white p-8 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 flex flex-col justify-between hover:border-emerald-600 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300">
+                        <div>
+                            <h3 class="text-lg font-bold text-zinc-900">Plano Básico</h3>
+                            <p class="text-xs text-zinc-500 mt-1">Ideal para começar com economia</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-extrabold text-zinc-900">€4.90</span>
+                                <span class="text-zinc-500 text-sm">/mês</span>
+                            </div>
+                            <ul class="space-y-3.5 text-sm text-zinc-600 mb-8 border-t border-stone-100 pt-6">
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> 10 GB Armazenamento SSD NVMe</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> 5 Contas de Email Corporativas</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Certificado SSL Grátis (Let's Encrypt)</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Painel de Controlo cPanel</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Tráfego Mensal Ilimitado</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="block text-center w-full py-3 bg-stone-100 hover:bg-zinc-900 hover:text-white text-zinc-900 font-semibold text-sm rounded-xl transition-colors">Subscrever Básico</a>
+                    </div>
+
+                    <!-- Plan 2: Profissional -->
+                    <div class="bg-white p-8 rounded-3xl border-2 border-emerald-700 flex flex-col justify-between shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300 relative">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-emerald-700 text-white px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider shadow-md">
+                            Mais Escolhido
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-zinc-900">Plano Profissional</h3>
+                            <p class="text-xs text-zinc-500 mt-1">Perfeito para empresas e equipas</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-extrabold text-zinc-900">€9.90</span>
+                                <span class="text-zinc-500 text-sm">/mês</span>
+                            </div>
+                            <ul class="space-y-3.5 text-sm text-zinc-600 mb-8 border-t border-stone-100 pt-6">
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> 50 GB Armazenamento SSD NVMe</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> 25 Contas de Email Profissionais</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Domínio .pt GRÁTIS (subscrição anual)</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Backups Diários Automáticos</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Suporte Prioritário Telefónico & Ticket</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="block text-center w-full py-3 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm rounded-xl transition-colors">Escolher Profissional</a>
+                    </div>
+
+                    <!-- Plan 3: Enterprise -->
+                    <div class="bg-white p-8 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 flex flex-col justify-between hover:border-emerald-600 hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300">
+                        <div>
+                            <h3 class="text-lg font-bold text-zinc-900">Plano Enterprise</h3>
+                            <p class="text-xs text-zinc-500 mt-1">Capacidade ampliada para operações maiores</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-extrabold text-zinc-900">€19.90</span>
+                                <span class="text-zinc-500 text-sm">/mês</span>
+                            </div>
+                            <ul class="space-y-3.5 text-sm text-zinc-600 mb-8 border-t border-stone-100 pt-6">
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> 150 GB NVMe / Recursos Dedicados</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Contas de Email Ilimitadas</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> IP Dedicado + Proteção DDoS Avançada</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> SSL Wildcard & Migração Gratuita</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-600"></i> Gestor de Conta Dedicado 24/7</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="block text-center w-full py-3 bg-stone-100 hover:bg-zinc-900 hover:text-white text-zinc-900 font-semibold text-sm rounded-xl transition-colors">Solicitar Solução Custom</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 3: DOMÍNIOS & SERVIDOR DE EMAIL ================= -->
+        <section id="domains" class="py-24 bg-white border-b border-stone-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Identidade Digital</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Registo de Domínios & Servidores de Email</h2>
+                    <p class="text-zinc-600 mt-3">Garanta o nome da sua marca e comunique profissionalmente com o seu próprio endereço de email corporativo.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-zinc-900">Emails Profissionais com o Nome da Sua Empresa</h3>
+                        <p class="text-zinc-600 text-sm leading-relaxed">
+                            Transmita total confiança aos seus clientes com um endereço corporativo exclusivo (ex: <code class="text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded font-mono">contacto@suaempresa.pt</code>).
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3.5">
+                                <div class="p-2.5 bg-emerald-50 text-emerald-700 rounded-xl border border-emerald-200"><i class="fa-solid fa-shield-virus"></i></div>
+                                <div>
+                                    <h4 class="text-zinc-900 font-semibold text-sm">Filtros Antispam e Antivírus Integrados</h4>
+                                    <p class="text-zinc-500 text-xs mt-1">Sistemas de proteção ativa para assegurar caixas de entrada limpas e seguras.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="p-2.5 bg-emerald-50 text-emerald-700 rounded-xl border border-emerald-200"><i class="fa-solid fa-laptop-code"></i></div>
+                                <div>
+                                    <h4 class="text-zinc-900 font-semibold text-sm">Webmail Moderno & Sincronização Mobile</h4>
+                                    <p class="text-zinc-500 text-xs mt-1">Aceda ao seu e-mail em qualquer lugar via IMAP/POP3 em iOS, Android e Outlook.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="p-2.5 bg-emerald-50 text-emerald-700 rounded-xl border border-emerald-200"><i class="fa-solid fa-key"></i></div>
+                                <div>
+                                    <h4 class="text-zinc-900 font-semibold text-sm">Autenticação DKIM, SPF e DMARC</h4>
+                                    <p class="text-zinc-500 text-xs mt-1">Garantia que as suas mensagens não vão parar à caixa de Spam dos seus clientes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-[#FAFAF9] p-8 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 transition-all duration-300">
+                        <h3 class="text-xl font-bold text-zinc-900 mb-6">Tabela de Preços de Domínios</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-4 bg-white rounded-xl border border-stone-200/80 shadow-sm">
+                                <span class="font-bold text-zinc-900">.PT <span class="text-xs text-zinc-500 font-normal">(Domínio Nacional)</span></span>
+                                <span class="text-emerald-700 font-extrabold">€8.90 /ano</span>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-white rounded-xl border border-stone-200/80 shadow-sm">
+                                <span class="font-bold text-zinc-900">.COM <span class="text-xs text-zinc-500 font-normal">(Internacional)</span></span>
+                                <span class="text-emerald-700 font-extrabold">€11.50 /ano</span>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-white rounded-xl border border-stone-200/80 shadow-sm">
+                                <span class="font-bold text-zinc-900">.EU <span class="text-xs text-zinc-500 font-normal">(União Europeia)</span></span>
+                                <span class="text-emerald-700 font-extrabold">€6.90 /ano</span>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-white rounded-xl border border-stone-200/80 shadow-sm">
+                                <span class="font-bold text-zinc-900">.NET / .ORG</span>
+                                <span class="text-emerald-700 font-extrabold">€12.90 /ano</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 4: MANUTENÇÃO & SUPORTE TÉCNICO ================= -->
+        <section id="hardware" class="py-24 border-b border-stone-200/80 bg-[#FAFAF9]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Serviços Técnicos Especializados</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Manutenção de Hardware & Infraestruturas</h2>
+                    <p class="text-zinc-600 mt-3">Assistência técnica especializada para portáteis, computadores de secretária e redes locais.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/90 shadow-xl shadow-stone-200/70 group hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="Tela notebook.jpg" 
+                                 alt="Manutenção de Portáteis Digital Host" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?q=80&w=800&auto=format&fit=crop';" />
+                            <span class="absolute top-3 right-3 bg-white/95 text-zinc-900 font-semibold text-xs px-3 py-1 rounded-full shadow-sm">Desktops & Gaming</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-zinc-900 mb-2">Substituição de Ecrãs & Cable Flat</h3>
+                            <p class="text-zinc-600 text-sm leading-relaxed mb-4">
+                                Reparação de portáteis com ecrãs partidos, substituição de cabos de sinal, teclados, dobradiças e recondicionamento geral.
+                            </p>
+                            <span class="text-xs font-semibold text-emerald-700 flex items-center gap-1.5"><i class="fa-solid fa-circle-check"></i> Peças Originais com Garantia</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/90 shadow-xl shadow-stone-200/70 group hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="Manutençao PC.jpg" 
+                                 alt="Reparação de Computadores PC Digital Host" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=800&auto=format&fit=crop';" />
+                            <span class="absolute top-3 right-3 bg-white/95 text-zinc-900 font-semibold text-xs px-3 py-1 rounded-full shadow-sm">Portáteis</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-zinc-900 mb-2">Manutenção Preventiva & Componentes</h3>
+                            <p class="text-zinc-600 text-sm leading-relaxed mb-4">
+                                Limpeza técnica interna, troca de massa térmica, otimização de coolers, upgrades de memória RAM e SSD para alta performance.
+                            </p>
+                            <span class="text-xs font-semibold text-emerald-700 flex items-center gap-1.5"><i class="fa-solid fa-circle-check"></i> Testes de Temperatura & Estresse</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/90 shadow-xl shadow-stone-200/70 group hover:shadow-2xl hover:shadow-stone-300/60 hover:-translate-y-0.5 transition-all duration-300">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="Sala racks.jpeg" 
+                                 alt="Infraestrutura e Redes" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800&auto=format&fit=crop';" />
+                            <span class="absolute top-3 right-3 bg-white/95 text-zinc-900 font-semibold text-xs px-3 py-1 rounded-full shadow-sm">Redes & Racks</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-zinc-900 mb-2">Montagem e Calibração de Racks</h3>
+                            <p class="text-zinc-600 text-sm leading-relaxed mb-4">
+                                Intervenção técnica em bastidores, cablagem de fibra/Cat6, testes de continuidade com multímetros e diagnóstico de rede local.
+                            </p>
+                            <span class="text-xs font-semibold text-emerald-700 flex items-center gap-1.5"><i class="fa-solid fa-circle-check"></i> Suporte On-Site & Remoto</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 5: NOSSA EQUIPA ================= -->
+        <section id="team" class="py-24 bg-white border-b border-stone-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Apoio Próximo</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Conheça a Equipa Digital Host</h2>
+                    <p class="text-zinc-600 mt-3">Especialistas comprometidos com a clareza, rapidez e segurança da presença online da sua empresa.</p>
+                </div>
+
+                <div class="relative rounded-3xl overflow-hidden border border-stone-200/90 shadow-xl shadow-stone-200/70">
+                    <img src="Gr Funcionárias.jpg" 
+                         alt="Equipa de Colaboradores Digital Host" 
+                         class="w-full h-96 object-cover"
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop';" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/30 to-transparent flex items-end p-8">
+                        <div>
+                            <span class="bg-emerald-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Atendimento Direto</span>
+                            <h3 class="text-2xl font-bold text-white mt-2">Profissionais Qualificados ao Seu Serviço</h3>
+                            <p class="text-zinc-200 text-sm max-w-2xl mt-1">Acompanhamento personalizado em português desde o registo do domínio até à publicação do seu site e configuração dos e-mails.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 6: CONTACTOS & FORMULÁRIO (WHATSAPP + TURSO) ================= -->
+        <section id="contact" class="py-24 bg-[#FAFAF9]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Fale Connosco</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-2">Peça Já o Seu Site Económico</h2>
+                    <p class="text-zinc-600 mt-3">Preencha os dados abaixo e envie a sua mensagem diretamente pelo WhatsApp para iniciarmos o seu projeto.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-10">
+                    <!-- Form WhatsApp -->
+                    <div class="lg:col-span-7 bg-white p-8 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70">
+                        <form onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-zinc-700 mb-1.5">Nome Completo</label>
+                                    <input type="text" id="wp-name" required placeholder="O seu nome" class="w-full bg-[#FAFAF9] border border-stone-300 rounded-xl px-4 py-3 text-sm text-zinc-900 focus:outline-none focus:border-emerald-600">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-zinc-700 mb-1.5">Email</label>
+                                    <input type="email" id="wp-email" required placeholder="seuemail@empresa.pt" class="w-full bg-[#FAFAF9] border border-stone-300 rounded-xl px-4 py-3 text-sm text-zinc-900 focus:outline-none focus:border-emerald-600">
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-zinc-700 mb-1.5">Telefone / Telemóvel</label>
+                                    <input type="tel" id="wp-phone" placeholder="+351 910 000 000" class="w-full bg-[#FAFAF9] border border-stone-300 rounded-xl px-4 py-3 text-sm text-zinc-900 focus:outline-none focus:border-emerald-600">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-zinc-700 mb-1.5">Serviço Pretendido</label>
+                                    <select id="wp-service" class="w-full bg-[#FAFAF9] border border-stone-300 rounded-xl px-4 py-3 text-sm text-zinc-900 focus:outline-none focus:border-emerald-600">
+                                        <option>Site Económico + Domínio & E-mail Profissional</option>
+                                        <option>Hospedagem Web & E-mail</option>
+                                        <option>Registo de Domínios & E-mail</option>
+                                        <option>Manutenção de Portáteis / PCs</option>
+                                        <option>Apoio Técnico Geral</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-zinc-700 mb-1.5">Mensagem</label>
+                                <textarea id="wp-message" rows="4" required placeholder="Conte-nos brevemente sobre o seu negócio ou o domínio que pretende..." class="w-full bg-[#FAFAF9] border border-stone-300 rounded-xl px-4 py-3 text-sm text-zinc-900 focus:outline-none focus:border-emerald-600"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm rounded-xl transition-colors flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> Enviar Mensagem via WhatsApp
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Side Info -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+                        <div class="bg-white p-7 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 transition-all duration-300 space-y-4">
+                            <h4 class="text-zinc-900 font-bold text-lg">Digital Host — Contacto Portugal</h4>
+                            <div class="flex items-start gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-location-dot text-emerald-700 mt-1"></i>
+                                <span>Braga, Portugal</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-envelope text-emerald-700"></i>
+                                <span class="text-emerald-800 font-mono font-medium">contacto@digitalhost.pt</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-phone text-emerald-700"></i>
+                                <span>+351 922 234 836</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-7 rounded-3xl border border-stone-200/90 shadow-xl shadow-stone-200/70 hover:shadow-2xl hover:shadow-stone-300/60 transition-all duration-300 space-y-4">
+                            <h4 class="text-zinc-900 font-bold text-lg">Digital Host — Suporte Técnico</h4>
+                            <div class="flex items-start gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-location-dot text-emerald-700 mt-1"></i>
+                                <span>Braga, Portugal</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-envelope text-emerald-700"></i>
+                                <span class="text-emerald-800 font-mono font-medium">suporte@digitalhost.pt</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-zinc-600">
+                                <i class="fa-solid fa-phone text-emerald-700"></i>
+                                <span>+351 922 234 836</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-stone-200 py-12 text-zinc-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="font-display text-xl tracking-tight text-zinc-900 mb-3">
+                        <span class="font-normal">digital</span><span class="font-extrabold">host</span><span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-600 ml-1"></span>
+                    </div>
+                    <p class="text-xs text-zinc-500 leading-relaxed">
+                        Registo de domínios, criação económica e hospedagem de sites, servidores de e-mail profissional e manutenção técnica em Portugal.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="text-zinc-900 font-semibold text-xs uppercase tracking-wider mb-4">Navegação</h5>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#proposta" class="hover:text-emerald-700">Como Funciona</a></li>
+                        <li><a href="#hosting" class="hover:text-emerald-700">Hospedagem Web</a></li>
+                        <li><a href="#domains" class="hover:text-emerald-700">Registo de Domínios</a></li>
+                        <li><a href="#hardware" class="hover:text-emerald-700">Manutenção IT</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-zinc-900 font-semibold text-xs uppercase tracking-wider mb-4">Soluções</h5>
+                    <ul class="space-y-2 text-xs">
+                        <li>Sites Económicos para Iniciantes</li>
+                        <li>Domínios .PT / .COM / .EU</li>
+                        <li>E-mail com Domínio da Empresa</li>
+                        <li>Suporte Técnico Direto</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-zinc-900 font-semibold text-xs uppercase tracking-wider mb-4">Alojamento</h5>
+                    <p class="text-xs text-zinc-500 mb-3">Publicado e otimizado via GitHub Pages.</p>
+                    <div class="flex gap-3 text-zinc-600 text-lg">
+                        <i class="fa-brands fa-github"></i>
+                        <i class="fa-solid fa-lock text-emerald-700"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-100 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-400">
+                <p>© <span id="year"></span> digitalhost. Todos os direitos reservados.</p>
+                <p>Braga, Portugal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function toggleMenu() {
+            document.getElementById('mobile-drawer').classList.toggle('hidden');
+        }
+
+        // Domain Search Simulation
+        function searchDomain(e) {
+            e.preventDefault();
+            const query = document.getElementById('domain-search-input').value.trim();
+            const output = document.getElementById('domain-search-output');
+            if (!query) return;
+
+            output.classList.remove('hidden');
+            output.className = "mt-3 text-sm p-3.5 rounded-xl border bg-white border-stone-300 text-zinc-700 shadow-lg shadow-stone-200/70";
+            output.innerHTML = `<i class="fa-solid fa-spinner fa-spin mr-2 text-emerald-700"></i>A verificar disponibilidade de <strong>${query}</strong>...`;
+
+            setTimeout(() => {
+                output.className = "mt-3 text-sm p-3.5 rounded-xl border bg-emerald-50 border-emerald-200 text-emerald-900 flex items-center justify-between shadow-lg shadow-stone-200/70";
+                output.innerHTML = `
+                    <span><i class="fa-solid fa-circle-check text-emerald-700 mr-2"></i> O domínio <strong>${query}</strong> está disponível para registo!</span>
+                    <a href="#contact" class="px-3.5 py-1.5 bg-emerald-700 text-white font-semibold text-xs rounded-lg hover:bg-emerald-800">Reservar</a>
+                `;
+            }, 600);
+        }
+
+        // WhatsApp + Turso Database Form Handler
+        async function sendToWhatsApp(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('wp-name').value;
+            const email = document.getElementById('wp-email').value;
+            const phone = document.getElementById('wp-phone').value;
+            const service = document.getElementById('wp-service').value;
+            const message = document.getElementById('wp-message').value;
+
+            // 1. Guardar automaticamente na tabela 'contactos' do Turso
+            const TURSO_URL = "https://digitalhostdb-beselga.aws-eu-west-1.turso.io/v2/pipeline";
+            const AUTH_TOKEN = "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3OTQyNjI4MzMsImlkIjoiMDFhMWMyM2UtYmIwMS03ZDZiLWIxZmQtNzY2YjNlNDczOTJmIiwia2lkIjoiOXRqVjlKV1dKU29vam5fa3pCc0g3WThsbVR6VmdJSTdFRnlZdkJWTDJRNCIsInJpZCI6IjhhYjA4MTdkLTgzZGUtNGExNi1iNjY4LWJiMmYxZjc2OTRhNSJ9.aXeDF49XyVSfUWn1BoN97WEiVK6Hv0oHtXzTh8qXbPDhKuhvjQmf-kgFiMEbBMoK-EBaP5TJ9UwO2LfhD36ZDQ";
+
+            const payload = {
+                requests: [
+                    {
+                        type: "execute",
+                        stmt: {
+                            sql: "INSERT INTO contactos (nome_completo, email, telefone, servico_pretendido, mensagem) VALUES (?, ?, ?, ?, ?)",
+                            args: [
+                                { type: "text", value: name },
+                                { type: "text", value: email },
+                                { type: "text", value: phone },
+                                { type: "text", value: service },
+                                { type: "text", value: message }
+                            ]
+                        }
+                    },
+                    { type: "close" }
+                ]
+            };
+
+            try {
+                await fetch(TURSO_URL, {
+                    method: "POST",
+                    headers: {
+                        "Authorization": `Bearer ${AUTH_TOKEN}`,
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+                console.log("Lead guardada com sucesso na base de dados Digital Host!");
+            } catch (error) {
+                console.error("Erro ao registar contacto na nuvem:", error);
+            }
+
+            // 2. Redirecionar para o WhatsApp
+            const whatsappNumber = "351922234836"; 
+
+            let interesseTexto = "Gostaria de obter mais informações sobre os vossos serviços.";
+            if (service.includes("Site Económico")) {
+                interesseTexto = "Tenho interesse no pacote de Site Económico com registo de domínio e e-mail profissional.";
+            } else if (service.includes("Hospedagem")) {
+                interesseTexto = "Tenho interesse em contratar um plano de Hospedagem Web.";
+            } else if (service.includes("Domínios")) {
+                interesseTexto = "Gostaria de registar um Domínio e configurar E-mail Profissional.";
+            } else if (service.includes("Manutenção")) {
+                interesseTexto = "Preciso de suporte técnico para Manutenção de Portáteis / PCs.";
+            }
+
+            const textoMensagem = 
+                `Novo Pedido via Site - Digital Host\n\n` +
+                `Nome: ${name}\n` +
+                `Email: ${email}\n` +
+                `Telemóvel: ${phone}\n` +
+                `Serviço: ${service}\n` +
+                `Mensagem: ${message}\n\n` +
+                `${interesseTexto}`;
+
+            const url = `https://wa.me/${whatsappNumber}?text=` + encodeURIComponent(textoMensagem);
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
